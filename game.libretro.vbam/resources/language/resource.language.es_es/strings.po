@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: game.libretro.vbam\n"
 "Report-Msgid-Bugs-To: translations@kodi.tv\n"
 "POT-Creation-Date: 2017-02-04 09:56i\n"
-"PO-Revision-Date: 2026-02-09 09:13+0000\n"
+"PO-Revision-Date: 2026-12-18 18:03+0000\n"
 "Last-Translator: Alfonso Cachero <alfonso.cachero@gmail.com>\n"
 "Language-Team: Spanish (Spain) <https://kodi.weblate.cloud/projects/kodi-add-ons-game/game-libretro-vbam/es_es/>\n"
 "Language: es_es\n"
@@ -15,7 +15,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.15.2\n"
+"X-Generator: Weblate 2026.12.2\n"
 
 msgctxt "Addon Summary"
 msgid "Nintendo - Game Boy Advance (VBA-M)"
@@ -27,19 +27,19 @@ msgstr "VBA-M es un emulador de Nintendo Game Boy y Game Boy Advance basado en e
 
 msgctxt "#30001"
 msgid "Use Official BIOS (If Available)"
-msgstr "Utilizar BIOS Oficial (si está disponible)"
+msgstr "Usar BIOS Oficial (Si Está Disponible)"
 
 msgctxt "#30002"
 msgid "Force-Enable RTC"
-msgstr "Forzar Activación RTC"
+msgstr "Forzar Activación del RTC"
 
 msgctxt "#30003"
 msgid "(GB) Emulated Hardware (Needs Restart)"
-msgstr "(GB) Hardware Emulado (Requiere Reinicio)"
+msgstr "(GB) Hardware Emulado (Requiere Reiniciar)"
 
 msgctxt "#30004"
 msgid "(GB) Enable Colorizer Hack (Needs Restart)"
-msgstr "(GB) Activar Hack Coloreador (Necesita Reiniciar)"
+msgstr "(GB) Activar Hack de Coloreado (Requiere Reiniciar)"
 
 msgctxt "#30005"
 msgid "(GB) Color Palette"
@@ -71,35 +71,35 @@ msgstr "Nivel del Sensor Solar"
 
 msgctxt "#30015"
 msgid "Sensors Deadzone (%)"
-msgstr "Sensores Zona Muerta (%)"
+msgstr "Zona Muerta de los Sensores (%)"
 
 msgctxt "#30016"
 msgid "Sensor Sensitivity (Gyroscope) (%)"
-msgstr "Sensibilidad del Sensor (giroscopio) (%)"
+msgstr "Sensibilidad del Sensor (Giroscopio) (%)"
 
 msgctxt "#30017"
 msgid "Sensor Sensitivity (Tilt) (%)"
-msgstr "Sensibilidad del Sensor (inclinación) (%)"
+msgstr "Sensibilidad del Sensor (Inclinación) (%)"
 
 msgctxt "#30018"
 msgid "Swap Left/Right Analog"
-msgstr "Intercambiar Analógico Izquierda/Derecha"
+msgstr "Intercambiar Analógico Izquierdo/Derecho"
 
 msgctxt "#30025"
 msgid "Show Background Layer 1"
-msgstr "Mostrar Capa de Segundo Plano 1"
+msgstr "Mostrar Capa de Fondo 1"
 
 msgctxt "#30026"
 msgid "Show Background Layer 2"
-msgstr "Mostrar Capa de Segundo Plano 2"
+msgstr "Mostrar Capa de Fondo 2"
 
 msgctxt "#30027"
 msgid "Show Background Layer 3"
-msgstr "Mostrar Capa de Segundo Plano 3"
+msgstr "Mostrar Capa de Fondo 3"
 
 msgctxt "#30028"
 msgid "Show Background Layer 4"
-msgstr "Mostrar Capa de Segundo Plano 4"
+msgstr "Mostrar Capa de Fondo 4"
 
 msgctxt "#30029"
 msgid "Show Sprite Layer"
@@ -115,11 +115,11 @@ msgstr "Mostrar Capa de Ventana 2"
 
 msgctxt "#30032"
 msgid "Show Sprite Window Layer"
-msgstr "Mostrar Capa de Ventana de Sprite"
+msgstr "Mostrar Capa de Ventana de Sprites"
 
 msgctxt "#30033"
 msgid "LCD Color Filter Type"
-msgstr "Tipo de Filtro Color LCD"
+msgstr "Tipo de Filtro de Color LCD"
 
 msgctxt "#30034"
 msgid "LCD Color Lighten/Darken"
@@ -127,303 +127,303 @@ msgstr "Iluminar/Oscurecer Color LCD"
 
 msgctxt "#30035"
 msgid "(GBA) Sound Interpolation"
-msgstr "Interpolación de Sonido (GBA)"
+msgstr "(GBA) Interpolación de Sonido"
 
 msgctxt "#30036"
 msgid "(GBA) Sound Filtering"
-msgstr "Filtrado de Sonido (GBA)"
+msgstr "(GBA) Filtrado de Sonido"
 
 msgctxt "#30037"
 msgid "(GB) Sound Effects"
-msgstr "Efectos de Sonido (GB)"
+msgstr "(GB) Efectos de Sonido"
 
 msgctxt "#30038"
 msgid "(GB) Echo Effects"
-msgstr "Efectos de Eco (GB)"
+msgstr "(GB) Efectos de Eco"
 
 msgctxt "#30039"
 msgid "(GB) Stereo Effects"
-msgstr "Efectos Estéreo (GB)"
+msgstr "(GB) Efectos Estéreo"
 
 msgctxt "#30040"
 msgid "(GB) Surround Effects"
-msgstr "Efectos Surround (GB)"
+msgstr "(GB) Efectos Surround"
 
 msgctxt "#30041"
 msgid "Square Channel 1 (Sweep)"
-msgstr "Canal 1 Cuadrado (Barrer)"
+msgstr "Canal Cuadrado 1 (Barrido)"
 
 msgctxt "#30042"
 msgid "Square Channel 2"
-msgstr "Canal 2 Cuadrado"
+msgstr "Canal Cuadrado 2"
 
 msgctxt "#30043"
 msgid "Wave Channel"
-msgstr "Canal Onda"
+msgstr "Canal de Onda"
 
 msgctxt "#30044"
 msgid "Noise Channel"
-msgstr "Canal Ruido"
+msgstr "Canal de Ruido"
 
 msgctxt "#30045"
 msgid "Direct Sound A (GBA only)"
-msgstr "Direct Sound A (Solo GBA)"
+msgstr "Direct Sound A (solo GBA)"
 
 msgctxt "#30046"
 msgid "Direct Sound B (GBA only)"
-msgstr "Direct Sound B (Solo GBA)"
+msgstr "Direct Sound B (solo GBA)"
 
 msgctxt "#30047"
 msgid "System"
-msgstr ""
+msgstr "Sistema"
 
 msgctxt "#30048"
 msgid "Configure system options."
-msgstr ""
+msgstr "Configura las opciones del sistema."
 
 msgctxt "#30049"
 msgid "Use official BIOS when available. Core needs to be restarted for changes to apply."
-msgstr ""
+msgstr "Usa la BIOS oficial cuando está disponible. Es necesario reiniciar el núcleo para aplicar los cambios."
 
 msgctxt "#30050"
 msgid "Forces the internal real-time clock to be enabled regardless of rom. Usuable for rom patches that requires clock to be enabled (aka Pokemon)."
-msgstr ""
+msgstr "Fuerza la activación del reloj interno en tiempo real independientemente de la rom. Útil para parches de rom que requieren el reloj activado (p. ej., Pokemon)."
 
 msgctxt "#30051"
 msgid "Sets the Game Boy hardware type to emulate. Restart core to apply."
-msgstr ""
+msgstr "Establece el tipo de hardware de Game Boy que se emula. Reiniciar el núcleo para aplicarlo."
 
 msgctxt "#30052"
 msgid "Game Boy Color"
-msgstr ""
+msgstr "Game Boy Color"
 
 msgctxt "#30053"
 msgid "Automatic"
-msgstr ""
+msgstr "Automático"
 
 msgctxt "#30054"
 msgid "Super Game Boy"
-msgstr ""
+msgstr "Super Game Boy"
 
 msgctxt "#30055"
 msgid "Game Boy"
-msgstr ""
+msgstr "Game Boy"
 
 msgctxt "#30056"
 msgid "Game Boy Advance"
-msgstr ""
+msgstr "Game Boy Advance"
 
 msgctxt "#30057"
 msgid "Super Game Boy 2"
-msgstr ""
+msgstr "Super Game Boy 2"
 
 msgctxt "#30058"
 msgid "Allows Colorizer hacked GB games (e.g. DX patched games) to normally run in GBC/GBA hardware type. This also disables the use of bios file. NOT RECOMMENDED for use on non-colorized games."
-msgstr ""
+msgstr "Permite que los juegos de GB con hack de coloreado (p. ej., juegos con parche DX) funcionen con normalidad con el tipo de hardware GBC/GBA. También desactiva el uso del archivo de bios. NO SE RECOMIENDA usarlo con juegos sin colorear."
 
 msgctxt "#30059"
 msgid "Video"
-msgstr ""
+msgstr "Vídeo"
 
 msgctxt "#30060"
 msgid "Configure video options."
-msgstr ""
+msgstr "Configura las opciones de vídeo."
 
 msgctxt "#30061"
 msgid "Set Game Boy palettes to use."
-msgstr ""
+msgstr "Establece las paletas de Game Boy que se usan."
 
 msgctxt "#30062"
 msgid "When enabled, if loaded content is SGB compatible, this will show the border from the game if available."
-msgstr ""
+msgstr "Si se activa y el contenido cargado es compatible con SGB, muestra el borde del juego si está disponible."
 
 msgctxt "#30063"
 msgid "Darkens the onscreen colors by applying a screen filter."
-msgstr ""
+msgstr "Oscurece los colores en pantalla aplicando un filtro de pantalla."
 
 msgctxt "#30064"
 msgid "Screen filter type for onscreen colors."
-msgstr ""
+msgstr "Tipo de filtro de pantalla para los colores en pantalla."
 
 msgctxt "#30065"
 msgid "LCD Color Filter GBA Panel"
-msgstr ""
+msgstr "Panel GBA del Filtro de Color LCD"
 
 msgctxt "#30066"
 msgid "LCD panel the GBA color correction emulates."
-msgstr ""
+msgstr "Panel LCD que emula la corrección de color de GBA."
 
 msgctxt "#30067"
 msgid "LCD Color Filter GBC Panel"
-msgstr ""
+msgstr "Panel GBC del Filtro de Color LCD"
 
 msgctxt "#30068"
 msgid "LCD panel the GBC color correction emulates."
-msgstr ""
+msgstr "Panel LCD que emula la corrección de color de GBC."
 
 msgctxt "#30069"
 msgid "Darken GBA or lighten GBC in %."
-msgstr ""
+msgstr "Oscurece GBA o aclara GBC en %."
 
 msgctxt "#30070"
 msgid "Simulates LCD ghosting effects. 'Smart' attempts to detect screen flickering, and only performs a 50:50 mix on affected pixels, while 'Motion Blur' mimics natural LCD response times by combining multiple buffered frames. 'Smart' blending is required when playing games that aggressively exploit LCD ghosting for transparency effects (Wave Race, Chikyuu Kaihou Gun ZAS, F-Zero, the Boktai series...)."
-msgstr ""
+msgstr "Simula los efectos de imagen fantasma de las pantallas LCD. 'Inteligente' intenta detectar el parpadeo de la pantalla y solo hace una mezcla 50:50 en los píxeles afectados, mientras que 'Desenfoque de Movimiento' imita los tiempos de respuesta naturales de una LCD combinando varios fotogramas almacenados en búfer. La mezcla 'Inteligente' es necesaria en los juegos que aprovechan intensamente la imagen fantasma de la LCD para crear efectos de transparencia (Wave Race, Chikyuu Kaihou Gun ZAS, F-Zero, la saga Boktai...)."
 
 msgctxt "#30071"
 msgid "Smart"
-msgstr ""
+msgstr "Inteligente"
 
 msgctxt "#30072"
 msgid "Motion Blur"
-msgstr ""
+msgstr "Desenfoque de Movimiento"
 
 msgctxt "#30073"
 msgid "Audio"
-msgstr ""
+msgstr "Audio"
 
 msgctxt "#30074"
 msgid "Configure audio options."
-msgstr ""
+msgstr "Configura las opciones de audio."
 
 msgctxt "#30075"
 msgid "Applies low-pass filtering to smooth high-frequency noise in PCM audio."
-msgstr ""
+msgstr "Aplica un filtro de paso bajo para suavizar el ruido de alta frecuencia del audio PCM."
 
 msgctxt "#30076"
 msgid "Audio Driver"
-msgstr ""
+msgstr "Controlador de Audio"
 
 msgctxt "#30077"
 msgid "Selects the audio output backend. \"None\" outputs no audio and only paces emulation with a timer; it is also used automatically if the normal driver fails to initialize. Core needs to be restarted for changes to apply."
-msgstr ""
+msgstr "Selecciona el backend de salida de audio. \"Ninguno\" no emite audio y solo marca el ritmo de la emulación con un temporizador; también se usa automáticamente si el controlador normal no se inicializa. Es necesario reiniciar el núcleo para aplicar los cambios."
 
 msgctxt "#30078"
 msgid "Normal"
-msgstr ""
+msgstr "Normal"
 
 msgctxt "#30079"
 msgid "None (timer paced)"
-msgstr ""
+msgstr "Ninguno (ritmo por temporizador)"
 
 msgctxt "#30080"
 msgid "Adjusts the intensity of the low-pass filter applied to audio (0 = none, 10 = maximum)."
-msgstr ""
+msgstr "Ajusta la intensidad del filtro de paso bajo aplicado al audio (0 = ninguno, 10 = máximo)."
 
 msgctxt "#30081"
 msgid "Enables or disabled all Game Boy sound effects."
-msgstr ""
+msgstr "Activa o desactiva todos los efectos de sonido de Game Boy."
 
 msgctxt "#30082"
 msgid "Mix level for the reflected (echo) signal (0 = none, 10 = maximum)."
-msgstr ""
+msgstr "Nivel de mezcla de la señal reflejada (eco) (0 = ninguno, 10 = máximo)."
 
 msgctxt "#30083"
 msgid "Adjusts stereo effect strength — higher values widen left/right placement (0 = none, 10 = maximum)"
-msgstr ""
+msgstr "Ajusta la intensidad del efecto estéreo — los valores más altos amplían la separación izquierda/derecha (0 = ninguno, 10 = máximo)"
 
 msgctxt "#30084"
 msgid "Adds a surround effect, placing some channels behind the listener for a wider soundstage."
-msgstr ""
+msgstr "Añade un efecto surround que coloca algunos canales detrás del oyente para ampliar el escenario sonoro."
 
 msgctxt "#30085"
 msgid "Input"
-msgstr ""
+msgstr "Entrada"
 
 msgctxt "#30086"
 msgid "Configure input options."
-msgstr ""
+msgstr "Configura las opciones de entrada."
 
 msgctxt "#30087"
 msgid "Enable or disable gamepad turbo buttons."
-msgstr ""
+msgstr "Activa o desactiva los botones turbo del mando."
 
 msgctxt "#30088"
 msgid "Repeat rate of turbo triggers in frames. Higher value triggers more."
-msgstr ""
+msgstr "Frecuencia de repetición del turbo en fotogramas. Un valor más alto lo activa más veces."
 
 msgctxt "#30089"
 msgid "Adjusts simulated solar level in Boktai games. L2/R2 buttons can also be used to quickly change levels."
-msgstr ""
+msgstr "Ajusta el nivel solar simulado en los juegos Boktai. También se pueden usar los botones L2/R2 para cambiar el nivel rápidamente."
 
 msgctxt "#30090"
 msgid "Set deadzone (in percent) of analog sticks."
-msgstr ""
+msgstr "Establece la zona muerta (en porcentaje) de los sticks analógicos."
 
 msgctxt "#30091"
 msgid "Default bind is left analog. Used to adjust sensitivity level for gyro-enabled games."
-msgstr ""
+msgstr "Por defecto se asigna al analógico izquierdo. Sirve para ajustar el nivel de sensibilidad en los juegos con giroscopio."
 
 msgctxt "#30092"
 msgid "Default bind is right analog. Used to adjust sensitivity level for gyro-enabled games."
-msgstr ""
+msgstr "Por defecto se asigna al analógico derecho. Sirve para ajustar el nivel de sensibilidad en los juegos con giroscopio."
 
 msgctxt "#30093"
 msgid "Swaps left and right analog stick function for gyro and tilt."
-msgstr ""
+msgstr "Intercambia la función de los sticks analógicos izquierdo y derecho para el giroscopio y la inclinación."
 
 msgctxt "#30094"
 msgid "Advanced options"
-msgstr ""
+msgstr "Opciones avanzadas"
 
 msgctxt "#30095"
 msgid "Configure advanced options which can enable or disable sound channels and graphics layers."
-msgstr ""
+msgstr "Configura las opciones avanzadas que permiten activar o desactivar canales de sonido y capas gráficas."
 
 msgctxt "#30096"
 msgid "Enables or disables square wave channel 1 with frequency sweep (tone + sweep)."
-msgstr ""
+msgstr "Activa o desactiva el canal 1 de onda cuadrada con barrido de frecuencia (tono + barrido)."
 
 msgctxt "#30097"
 msgid "Enables or disables square wave channel 2 (tone only)."
-msgstr ""
+msgstr "Activa o desactiva el canal 2 de onda cuadrada (solo tono)."
 
 msgctxt "#30098"
 msgid "Enables or disables programmable waveform channel (custom samples)."
-msgstr ""
+msgstr "Activa o desactiva el canal de forma de onda programable (muestras personalizadas)."
 
 msgctxt "#30099"
 msgid "Enables or disables noise generator channel (percussion / effects)."
-msgstr ""
+msgstr "Activa o desactiva el canal generador de ruido (percusión / efectos)."
 
 msgctxt "#30100"
 msgid "Enables or disables Direct Sound channel A (PCM / DMA audio stream)."
-msgstr ""
+msgstr "Activa o desactiva el canal A de Direct Sound (flujo de audio PCM / DMA)."
 
 msgctxt "#30101"
 msgid "Enables or disables Direct Sound channel B (PCM / DMA audio stream)."
-msgstr ""
+msgstr "Activa o desactiva el canal B de Direct Sound (flujo de audio PCM / DMA)."
 
 msgctxt "#30102"
 msgid "Shows or hides background layer 1."
-msgstr ""
+msgstr "Muestra u oculta la capa de fondo 1."
 
 msgctxt "#30103"
 msgid "Shows or hides background layer 2."
-msgstr ""
+msgstr "Muestra u oculta la capa de fondo 2."
 
 msgctxt "#30104"
 msgid "Shows or hides background layer 3."
-msgstr ""
+msgstr "Muestra u oculta la capa de fondo 3."
 
 msgctxt "#30105"
 msgid "Shows or hides background layer 4."
-msgstr ""
+msgstr "Muestra u oculta la capa de fondo 4."
 
 msgctxt "#30106"
 msgid "Shows or hides sprite layer."
-msgstr ""
+msgstr "Muestra u oculta la capa de sprites."
 
 msgctxt "#30107"
 msgid "Shows or hides window layer 1."
-msgstr ""
+msgstr "Muestra u oculta la capa de ventana 1."
 
 msgctxt "#30108"
 msgid "Shows or hides window layer 2."
-msgstr ""
+msgstr "Muestra u oculta la capa de ventana 2."
 
 msgctxt "#30109"
 msgid "Shows or hides sprite window layer."
-msgstr ""
+msgstr "Muestra u oculta la capa de ventana de sprites."
 
 #~ msgctxt "#30007"
 #~ msgid "(GB) Color Correction"
